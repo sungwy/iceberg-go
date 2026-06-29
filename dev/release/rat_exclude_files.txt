@@ -26,3 +26,4 @@ empty-puffin-uncompressed.bin
 sample-metric-data-uncompressed.bin
 sample-metric-data-compressed-zstd.bin
 puffin/testdata/*
+.gitmodules
